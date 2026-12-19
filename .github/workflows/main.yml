@@ -1,0 +1,14 @@
+name: Build Geode Mod
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build Android Mod
+    uses: geode-sdk/build-geode-mod/.github/workflows/build.yml@main
+    with:
+      platform: android64
+      geode: v5.0.0-beta.1
