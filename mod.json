@@ -1,0 +1,11 @@
+{
+	"geode": "5.0.0-beta.1",
+	"gd": {
+		"android": "2.2081"
+	},
+	"id": "ducbao.autofitdeco",
+	"name": "AutoFit Deco",
+	"version": "v1.0.0",
+	"developer": "ducbao1132010",
+	"description": "Sao chep va dan khop deco vao layout"
+}
